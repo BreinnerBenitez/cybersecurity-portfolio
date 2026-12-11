@@ -2,9 +2,9 @@
 
 ## 👨‍💻 Declaración Profesional
 
-Ingeniero de Sistemas con interés en ciberseguridad, desarrollo backend y seguridad de infraestructura tecnológica. Analizo sistemas, aplicaciones, bases de datos e infraestructura organizacional, apoyándome en mis conocimientos de desarrollo backend para proteger los principios fundamentales de la seguridad de la información: **confidencialidad, integridad y disponibilidad (CIA)**.
+Ingeniero de Sistemas con interés en ciberseguridad, desarrollo backend y seguridad de infraestructura tecnológica. Analizo sistemas, aplicaciones, bases de datos e infraestructura organizacional, apoyándome en mis conocimientos de desarrollo backend para proteger los principios fundamentales de la seguridad de la información: **confidencialidad, integridad y disponibilidad - CIA**.
 
-Me apasiona la detección de amenazas, el monitoreo de seguridad (SIEM/IDS) y el fortalecimiento de arquitecturas en la nube y entornos contenerizados. Busco profundizar continuamente en la respuesta ante incidentes y el análisis forense digital, desarrollando habilidades para diseñar soluciones resilientes que protejan los datos críticos, reduzcan riesgos operativos y fortalezcan la seguridad de las organizaciones.
+Me apasiona la detección de amenazas, el monitoreo de seguridad (SIEM/IDS) y el fortalecimiento de arquitecturas en la nube, entornos contenerizados. Busco profundizar continuamente en la respuesta ante incidentes y el análisis forense digital, desarrollando habilidades para diseñar soluciones resilientes que protejan los datos críticos, reduzcan riesgos operativos y fortalezcan la seguridad de las organizaciones.
 
 ---
 
