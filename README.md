@@ -10,7 +10,7 @@ Me apasiona la detección de amenazas, el monitoreo de seguridad (SIEM/IDS) y el
 
 ## 📌 Índice de Proyectos
 
-1. [Laboratorio SOC y Monitoreo de Seguridad en APIs (SIEM + IDS)](#-1-laboratorio-soc-y-monitoreo-de-seguridad-en-apis-siem--ids)
+1. [Laboratorio SOC y Monitoreo de Seguridad en APIs SIEM + IDS](#-1-laboratorio-soc-y-monitoreo-de-seguridad-en-apis-siem--ids)
 2. [Próximos Laboratorios](#-próximos-laboratorios-en-desarrollo)
 
 ---
