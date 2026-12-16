@@ -2,9 +2,9 @@
 
 ## 👨‍💻 Declaración Profesional
 
-Ingeniero de Sistemas con interés en ciberseguridad, desarrollo backend y seguridad de infraestructura tecnológica. Analizo sistemas, aplicaciones, bases de datos e infraestructura organizacional, apoyándome en mis conocimientos de desarrollo backend para proteger los principios fundamentales de la seguridad de la información: **confidencialidad, integridad y disponibilidad - CIA**.
+Ingeniero de Sistemas con interés en ciberseguridad, desarrollo backend y seguridad de infraestructura tecnológica. Analizo sistemas, aplicaciones, bases de datos e infraestructura organizacional, apoyándome en mis conocimientos de desarrollo backend para proteger los principios fundamentales de la seguridad de la información: **confidencialidad, integridad y disponibilidad (CIA)**.
 
-Me apasiona la detección de amenazas, el monitoreo de seguridad (SIEM/IDS) y el fortalecimiento de arquitecturas en la nube, entornos contenerizados. Busco profundizar continuamente en la respuesta ante incidentes y el análisis forense digital, desarrollando habilidades para diseñar soluciones resilientes que protejan los datos críticos, reduzcan riesgos operativos y fortalezcan la seguridad de las organizaciones.
+Me apasiona la detección de amenazas, el monitoreo de seguridad (SIEM/IDS) y el fortalecimiento de arquitecturas en la nube y entornos contenerizados. Busco profundizar continuamente en la respuesta ante incidentes y el análisis forense digital, desarrollando habilidades para diseñar soluciones resilientes que protejan los datos críticos, reduzcan riesgos operativos y fortalezcan la seguridad de las organizaciones.
 
 ---
 
@@ -32,11 +32,29 @@ Este proyecto simula un entorno empresarial híbrido (equipos físicos y virtual
 
 - **PC Físico 2 (Endpoint Windows/Linux):**
 
+
+
+
   - Equipo cliente con el agente Wazuh instalado, encargado de recolectar telemetría del sistema, registrar eventos de autenticación y supervisar la integridad de archivos (FIM).
 
 ### 📋 Progreso de Implementación y Pruebas
 
 - [x] Diseño de arquitectura de red híbrida y segmentación de máquinas virtuales.
+
+**Evidencia:**
+
+![Arquitectura de red](resources/diagramaciber.png)
+
+**Evidencia Java:**
+
+![Arquitectura de Java](resources/diagramacomponenteApi.png)
+
+**Código fuente de la API:**
+
+Puedes consultar el desarrollo de la API en el siguiente repositorio: 
+[🔗 API REST con Spring Boot](https://github.com/BreinnerBenitez/educativa)
+
+
 - [ ] Despliegue de Wazuh SIEM y API Spring Boot mediante contenedores Docker.
 - [ ] Configuración de Suricata IDS para inspección del tráfico de red.
 - [ ] Integración de logs desde el endpoint físico hacia el servidor central (puertos `1514/1515 TCP`).
