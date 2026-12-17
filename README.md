@@ -2,9 +2,9 @@
 
 ## 👨‍💻 Declaración Profesional
 
-Ingeniero de Sistemas con interés en ciberseguridad, desarrollo backend y seguridad de infraestructura tecnológica. Analizo sistemas, aplicaciones, bases de datos e infraestructura organizacional, apoyándome en mis conocimientos de desarrollo backend para proteger los principios fundamentales de la seguridad de la información: **confidencialidad, integridad y disponibilidad (CIA)**.
+Ingeniero de Sistemas con interés en ciberseguridad, desarrollo backend y seguridad de infraestructura tecnológica. Analizo sistemas, aplicaciones, bases de datos e infraestructura organizacional, apoyándome en mis conocimientos de desarrollo backend para proteger los principios fundamentales de la seguridad de la información: **confidencialidad, integridad y disponibilidad - CIA**.
 
-Me apasiona la detección de amenazas, el monitoreo de seguridad (SIEM/IDS) y el fortalecimiento de arquitecturas en la nube y entornos contenerizados. Busco profundizar continuamente en la respuesta ante incidentes y el análisis forense digital, desarrollando habilidades para diseñar soluciones resilientes que protejan los datos críticos, reduzcan riesgos operativos y fortalezcan la seguridad de las organizaciones.
+Me apasiona la detección de amenazas, el monitoreo de seguridad SIEM/IDS y el fortalecimiento de arquitecturas en la nube y entornos contenerizados. Busco profundizar continuamente en la respuesta ante incidentes y el análisis forense digital, desarrollando habilidades para diseñar soluciones resilientes que protejan los datos críticos, reduzcan riesgos operativos y fortalezcan la seguridad de las organizaciones.
 
 ---
 
@@ -15,7 +15,7 @@ Me apasiona la detección de amenazas, el monitoreo de seguridad (SIEM/IDS) y el
 
 ---
 
-## 🧪 1. Laboratorio SOC y Monitoreo de Seguridad en APIs (SIEM + IDS)
+## 🧪 1. Laboratorio SOC y Monitoreo de Seguridad en APIs - SIEM + IDS
 
 > **Estado actual:** 🚧 Infraestructura desplegada. Ejecutando escenarios de ataque controlados y documentando evidencias.
 
@@ -23,19 +23,18 @@ Este proyecto simula un entorno empresarial híbrido (equipos físicos y virtual
 
 ### 🏗️ Arquitectura del Entorno
 
-- **Red Local (LAN / Wi-Fi):** Interconexión entre el host de virtualización y los endpoints monitoreados.
+- **Red Local LAN / Wi-Fi:** Interconexión entre el host de virtualización y los endpoints monitoreados.
 
-- **PC Físico 1 (Host de Virtualización):**
+- **PC Físico 1 - Host de Virtualización:**
 
-  - **VM 1 - Kali Linux (Atacante):** Ejecución de pruebas de intrusión, escaneo de red y ataques controlados a la API para validar las reglas de detección.
-  - **VM 2 - Ubuntu Server (Servidor Central):** Aloja una API desarrollada con Spring Boot (Docker), considerada un activo crítico. Su tráfico es inspeccionado mediante Suricata IDS y su infraestructura es monitoreada mediante Wazuh SIEM (Docker), con un Dashboard centralizado.
+  - **VM 1 - Kali Linux - Atacante:** Ejecución de pruebas de intrusión, escaneo de red y ataques controlados a la API para validar las reglas de detección.
+  - **VM 2 - Ubuntu Server Servidor Central:** Aloja una API desarrollada con Spring Boot - Docker, considerada un activo crítico. Su tráfico es inspeccionado mediante Suricata IDS y su infraestructura es monitoreada mediante Wazuh SIEM Docker, con un Dashboard centralizado.
 
-- **PC Físico 2 (Endpoint Windows/Linux):**
-
-
+- **PC Físico 2 (Endpoint - Linux):**
 
 
-  - Equipo cliente con el agente Wazuh instalado, encargado de recolectar telemetría del sistema, registrar eventos de autenticación y supervisar la integridad de archivos (FIM).
+
+  - Equipo cliente con el agente Wazuh instalado, encargado de recolectar telemetría del sistema, registrar eventos de autenticación y supervisar la integridad de archivos -FIM.
 
 ### 📋 Progreso de Implementación y Pruebas
 
@@ -63,9 +62,9 @@ Puedes consultar el desarrollo de la API en el siguiente repositorio:
 
 ---
 
-## 🚀 Próximos Laboratorios (En Desarrollo)
+## 🚀 Próximos Laboratorios En Desarrollo
 
-### 🔐 Endurecimiento de APIs REST (AppSec)
+### 🔐 Endurecimiento de APIs REST AppSec
 
 Implementación de mecanismos de seguridad para aplicaciones backend desarrolladas con Spring Boot:
 
