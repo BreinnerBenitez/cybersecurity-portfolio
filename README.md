@@ -53,6 +53,10 @@ Este proyecto simula un entorno empresarial híbrido (equipos físicos y virtual
 Puedes consultar el desarrollo de la API en el siguiente repositorio: 
 [🔗 API REST con Spring Boot](https://github.com/BreinnerBenitez/educativa)
 
+**Evidencia VMkali conexion entre maquina host :**
+
+![Arquitectura de Java](resources/configuracionVMkali.png)
+
 
 - [ ] Despliegue de Wazuh SIEM y API Spring Boot mediante contenedores Docker.
 - [ ] Configuración de Suricata IDS para inspección del tráfico de red.
